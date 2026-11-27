@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Undangan Pernikahan Nurlin & Arya</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+<!-- COVER -->
+<div id="cover">
+  <svg class="moon" viewBox="0 0 100 100" aria-hidden="true">
+    <path d="M62 12a38 38 0 1 0 26 66A32 32 0 0 1 62 12z" fill="#C9A24D"/>
+    <path d="M80 20l2.5 7 7 2.5-7 2.5-2.5 7-2.5-7-7-2.5 7-2.5z" fill="#F3DE9E"/>
+  </svg>
+  <p class="subtitle">Undangan Pernikahan</p>
+  <h1 class="names">Nurlin <span class="amp shine">&amp;</span> Arya</h1>
+  <p class="to">Kepada Yth. Bapak/Ibu/Saudara/i<b id="guest">Tamu Undangan</b></p>
+  <button class="btn pulse" id="openBtn">Buka Undangan</button>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <svg class="moon" viewBox="0 0 100 100" aria-hidden="true">
+    <path d="M62 12a38 38 0 1 0 26 66A32 32 0 0 1 62 12z" fill="#C9A24D"/>
+    <path d="M80 20l2.5 7 7 2.5-7 2.5-2.5 7-2.5-7-7-2.5 7-2.5z" fill="#F3DE9E"/>
+  </svg>
+  <p class="subtitle">Kami akan menikah</p>
+  <h1>Nurlin<br><span class="shine">&amp;</span> Arya</h1>
+  <p class="date">Minggu, 27 Desember 2026</p>
+  <div class="count" id="count" aria-label="Hitung mundur">
+    <div><b id="d">0</b><span>Hari</span></div>
+    <div><b id="h">0</b><span>Jam</span></div>
+    <div><b id="m">0</b><span>Menit</span></div>
+    <div><b id="s">0</b><span>Detik</span></div>
+  </div>
+</section>
+
+<!-- AYAT -->
+<section class="mid corners-dark">
+  <div class="wrap">
+    <p class="ar">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
+    <h2>Assalamu'alaikum Wr. Wb.</h2>
+    <p>Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyelenggarakan pernikahan putra-putri kami. Merupakan kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p>
+  </div>
+</section>
+
+<!-- MEMPELAI -->
+<section class="light corners-dark">
+  <div class="wrap" style="max-width:760px">
+    <h2>Mempelai</h2>
+    <div class="couple">
+      <div class="rl">
+        <div class="photo">N</div><!-- ganti dengan: <img src="foto-nurlin.jpg" alt="Nurlin"> -->
+        <h3>Nurlin</h3>
+        <small>Putri dari Bapak Nasir Arbi &amp; Ibu Aswin Abusama</small>
+      </div>
+      <div class="rr">
+        <div class="photo">A</div><!-- ganti dengan: <img src="foto-arya.jpg" alt="Arya"> -->
+        <h3>Arya</h3>
+        <small>Putra dari Bapak ........ &amp; Ibu ........</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACARA -->
+<section class="dark corners-light">
+  <div class="wrap" style="max-width:760px">
+    <h2>Rangkaian Acara</h2>
+    <div class="events">
+      <div class="card">
+        <h3>Akad Nikah</h3>
+        <p>Minggu, 27 Desember 2026<br>Pukul 08.00 WITA</p>
+        <p>Desa Sidomukti, Dusun Gandaria,<br>Kec. Mootilango, Kab. Gorontalo</p>
+      </div>
+      <div class="card">
+        <h3>Resepsi</h3>
+        <p>Minggu, 27 Desember 2026<br>Pukul 14.00 WITA – selesai</p>
+        <p>Desa Sidomukti, Dusun Gandaria,<br>Kec. Mootilango, Kab. Gorontalo</p>
+      </div>
+    </div>
+    <a class="btn ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Desa+Sidomukti+Dusun+Gandaria+Mootilango+Gorontalo">Lihat Lokasi di Google Maps</a>
+  </div>
+</section>
+
+<!-- RSVP -->
+<section class="mid corners-dark">
+  <div class="wrap">
+    <h2>Konfirmasi Kehadiran</h2>
+    <p>Mohon isi formulir ini agar kami dapat menyiapkan tempat untuk Anda.</p>
+    <form id="rsvp">
+      <div><label for="nama">Nama</label><input id="nama" required placeholder="Nama lengkap Anda"></div>
+      <div><label for="hadir">Kehadiran</label>
+        <select id="hadir"><option value="Hadir">Hadir</option><option value="Tidak hadir">Tidak hadir</option></select></div>
+      <div><label for="jumlah">Jumlah tamu</label><input id="jumlah" type="number" min="1" max="10" value="1"></div>
+      <div><label for="ucap">Ucapan &amp; doa</label><textarea id="ucap" rows="3" placeholder="Tuliskan doa restu untuk kedua mempelai..."></textarea></div>
+      <button class="btn" type="submit">Kirim lewat WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<!-- UCAPAN -->
+<section class="light corners-dark">
+  <div class="wrap">
+    <h2>Ucapan &amp; Doa</h2>
+    <div id="wishes"></div>
+  </div>
+</section>
+
+<!-- HADIAH -->
+<section class="dark corners-light">
+  <div class="wrap">
+    <h2>Hadiah Digital</h2>
+    <p>Kehadiran Anda sudah menjadi hadiah terbaik. Jika ingin memberi tanda kasih, dapat melalui:</p>
+    <div class="gift">
+      <p>Bank ........ a.n. ........</p>
+      <p class="no" id="rek">0000 0000 0000</p>
+      <button class="btn ghost" id="copy">Salin nomor</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p class="arab-deco">بَارَكَ ٱللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا</p>
+  <p>Terima kasih atas doa dan kehadiran Anda.</p>
+  <p class="gold" style="font:600 1.7rem var(--serif);margin-top:8px">Nurlin &amp; Arya</p>
+</footer>
+
+<button id="music" aria-label="Putar/jeda musik" title="Putar / Jeda Musik">♪</button>
+<!-- Letakkan file lagu Janji Suci dengan nama audio.mp3 di folder yang sama -->
+<audio id="audio" loop preload="auto" src="audio.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
